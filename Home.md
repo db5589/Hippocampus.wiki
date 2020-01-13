@@ -15,5 +15,6 @@ Parkinson diseade subjects : First row contains five MR images from Cobra lab. F
 
 ![](https://raw.githubusercontent.com/db5589/Hippocampus/master/parkinson_bspline_urejeno.png)
 
-Next image compares mask of one of the hipoccampus from Cobra lab and mask that we get from SimpleITK.LabelView():
+Next image compares mask of one of the hipoccampus from Cobra lab and mask that we get from Python function SimpleITK.LabelView():
+
 ![](https://raw.githubusercontent.com/db5589/Hippocampus/master/atlas_and_labelVolume_hippocampus_white_background.png)
