@@ -8,12 +8,12 @@ In this work we We review 27 patients with Parkinson’s disease whose hippocamp
 Next are shown images from first affine transformation:
 Control subjects: First row contains five MR images from Cobra lab. First column contains all Control subjects MR images.
 
-![](https://raw.githubusercontent.com/db5589/Hippocampus/master/control_first_affine.png)
+![](https://raw.githubusercontent.com/db5589/Hippocampus/master/control_first_affine_urejeno.png)
 
 Next are shown images from second affine transformation:
 Control subjects: First row contains five MR images from Cobra lab. First column contains all Control subjects MR images.
 
-![](https://raw.githubusercontent.com/db5589/Hippocampus/master/control_second_affine.png)
+![](https://raw.githubusercontent.com/db5589/Hippocampus/master/control_second_affine_urejeno.png)
 
 Next are shown images from bspline transformation:
 Control subjects: First row contains five MR images from Cobra lab. First column contains all Control subjects MR images.
@@ -23,12 +23,12 @@ Control subjects: First row contains five MR images from Cobra lab. First column
 Next are shown images from first affine transformation:
 Parkinson diseade subjects : First row contains five MR images from Cobra lab. First column contains all Parkinson diseade subjects MR images.
 
-![](https://raw.githubusercontent.com/db5589/Hippocampus/master/parkinson_first_affine.png)
+![](https://raw.githubusercontent.com/db5589/Hippocampus/master/parkinson_first_affine_urejeno.png)
 
 Next are shown images from second affine transformation:
 Parkinson diseade subjects : First row contains five MR images from Cobra lab. First column contains all Parkinson diseade subjects MR images.
 
-![](https://raw.githubusercontent.com/db5589/Hippocampus/master/parkinson_second_affine.png)
+![](https://raw.githubusercontent.com/db5589/Hippocampus/master/parkinson_second_affine_urejeno.png)
 
 Next are shown images from bspline transformation:
 Parkinson diseade subjects : First row contains five MR images from Cobra lab. First column contains all Parkinson diseade subjects MR images.
